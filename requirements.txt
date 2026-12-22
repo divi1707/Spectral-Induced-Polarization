@@ -1,0 +1,7 @@
+numpy>=1.23
+scipy>=1.9
+matplotlib>=3.6
+# only needed for the scripts in legacy/
+scikit-learn>=1.1
+shapely>=2.0
+alphashape>=1.3
